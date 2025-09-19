@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task Analytics</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="renderAnalytics()">
+
+  <div class="navbar">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="index.html">Add Task</a>
+    <a href="status.html">Task Status</a>
+    <a href="analytics.html">Analytics</a>
+  </div>
+
+  <div class="container">
+    <h1>Analytics</h1>
+    <p><b>Total Tasks:</b> <span id="totalTasks">0</span></p>
+    <p><b>Completed Tasks:</b> <span id="completedTasks">0</span></p>
+    <p><b>Pending Tasks:</b> <span id="pendingTasks">0</span></p>
+
+    <div class="progress-bar">
+      <div class="progress" id="progress"></div>
+    </div>
+    <p style="text-align:center;">Progress Bar</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

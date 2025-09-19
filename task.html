@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Task</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="">
+
+  <div class="navbar">
+    <a href="dashboard.html">Dashboard</a>
+    <a href="index.html">Add Task</a>
+    <a href="status.html">Task Status</a>
+    <a href="analytics.html">Analytics</a>
+  
+  </div>
+
+  <div class="container">
+    <h1>Add New Task</h1>
+    <form id="taskForm">
+      <input type="text" id="title" placeholder="Task Title" required>
+      <textarea id="desc" placeholder="Task Description"></textarea>
+      <input type="date" id="date" required>
+      <select id="status">
+        <option value="Pending">Pending</option>
+        <option value="Completed">Completed</option>
+      </select>
+      <button type="submit">Add Task</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    document.getElementById("taskForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      let task = {
+        title: document.getElementById("title").value,
+        desc: document.getElementById("desc").value,
+        date: document.getElementById("date").value,
+        status: document.getElementById("status").value
+      };
+      saveTask(task);
+      alert("Task Added!");
+      this.reset();
+    });
+  </script>
+</body>
+</html>
